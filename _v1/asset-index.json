@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "asset_size_bytes": 48408385,
+  "asset_size_bytes": 48408177,
   "asset_count": 116,
   "file_count": 5,
   "pages": [
     {
       "url": "_v1/assets-00000.json",
-      "hash": "SHA256:82b2d8311d6642231c5a19d6323a693601406f32efcb22141f898b77ba159413"
+      "hash": "SHA256:f418e4f62a8fd46c62f557946b2cf2dd81e5a0e71d91df1f488617cf1f05d147"
     }
   ],
   "catalogs": [
@@ -65,6 +65,13 @@
         "c238752e-dbab-42eb-9501-ee91727d00ab"
       ],
       "simple_name": "Tool"
+    },
+    {
+      "path": "WGT",
+      "uuids": [
+        "955ffe04-da06-4fb1-8787-5e9034fbccff"
+      ],
+      "simple_name": "WGT"
     }
   ]
 }
