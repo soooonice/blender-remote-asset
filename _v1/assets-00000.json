@@ -2468,6 +2468,9 @@
       "thumbnail": {
         "url": "rig-model-Agora_thumbnails/Collection/demon.webp",
         "hash": "SHA256:72e47345a5daf034ed6ca4754f18dfde5e1c880cf44f0c50e90f198d6ebf797d"
+      },
+      "meta": {
+        "catalog_id": "9c5b04c3-be96-45b5-b053-4c8525641438"
       }
     },
     {
@@ -4898,8 +4901,8 @@
     },
     {
       "path": "rig-model-Agora.blend",
-      "size_in_bytes": 7701696,
-      "hash": "SHA256:caa2fba035fe4bf1e166d650169be59fdd59ac6e6a4ec7386e2bccc16059cff6",
+      "size_in_bytes": 7698749,
+      "hash": "SHA256:7abea7bb082fa2dc76653c4cbc5b6a179b26c9c80e212b7de2878dafcd30657d",
       "blender_version": "5.3.31"
     },
     {
