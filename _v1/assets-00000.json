@@ -1,5 +1,5 @@
 {
-  "asset_count": 116,
+  "asset_count": 117,
   "file_count": 5,
   "assets": [
     {
@@ -2457,6 +2457,20 @@
       }
     },
     {
+      "name": "Demon",
+      "id_type": "COLLECTION",
+      "files": [
+        "rig-model-Agora.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "rig-model-Agora_thumbnails/Collection/demon.webp",
+        "hash": "SHA256:72e47345a5daf034ed6ca4754f18dfde5e1c880cf44f0c50e90f198d6ebf797d"
+      }
+    },
+    {
       "name": "*Sandbag",
       "id_type": "COLLECTION",
       "files": [
@@ -4884,8 +4898,8 @@
     },
     {
       "path": "rig-model-Agora.blend",
-      "size_in_bytes": 6938538,
-      "hash": "SHA256:7b7395c1a8db6a7e0a983d1ab584180da20db6139817ae83d8b1e7490034c400",
+      "size_in_bytes": 7701696,
+      "hash": "SHA256:caa2fba035fe4bf1e166d650169be59fdd59ac6e6a4ec7386e2bccc16059cff6",
       "blender_version": "5.3.31"
     },
     {
