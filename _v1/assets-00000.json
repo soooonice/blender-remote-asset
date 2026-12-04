@@ -1,5 +1,5 @@
 {
-  "asset_count": 117,
+  "asset_count": 118,
   "file_count": 5,
   "assets": [
     {
@@ -99,6 +99,23 @@
       "thumbnail": {
         "url": "nice-asset_thumbnails/Material/mat-arrow.webp",
         "hash": "SHA256:7cce26e989da160a56c72cfe113d5095acc75d001ab5640e5e3e95ffad9893ca"
+      },
+      "meta": {
+        "catalog_id": "bdb643f5-094e-46e2-b7c3-c715011691b6"
+      }
+    },
+    {
+      "name": "Mat-Metallic +",
+      "id_type": "MATERIAL",
+      "files": [
+        "nice-asset.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "nice-asset_thumbnails/Material/mat-metallic.webp",
+        "hash": "SHA256:7c4d262d5b06f0ae49a74f9c412e36ec077fe110373fb348680441e41ebe5dc5"
       },
       "meta": {
         "catalog_id": "bdb643f5-094e-46e2-b7c3-c715011691b6"
@@ -4895,8 +4912,8 @@
     },
     {
       "path": "nice-asset.blend",
-      "size_in_bytes": 3005572,
-      "hash": "SHA256:bcfa5cf15b8d560deedff1ef1ed90c8daee274cdebb5f0c859421ca94dd3dfeb",
+      "size_in_bytes": 20133049,
+      "hash": "SHA256:9e63a99a357bbdd91427724c63a08c0bd7cf13b7cfb571d32a3b971fd5ac6bcb",
       "blender_version": "5.3.31"
     },
     {
