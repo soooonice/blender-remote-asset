@@ -2319,35 +2319,6 @@
       }
     },
     {
-      "name": "Conveyor belt",
-      "id_type": "OBJECT",
-      "files": [
-        "nice-asset.blend"
-      ],
-      "bl_versions": {
-        "min": "5.3"
-      },
-      "thumbnail": {
-        "url": "nice-asset_thumbnails/Object/conveyor-belt.webp",
-        "hash": "SHA256:6667715ccf6bd9cf1d0cb21bd8a727472c3f54d4754bb89b6dfa5e1e1d29588b"
-      },
-      "meta": {
-        "catalog_id": "1ce325b0-bcdd-4d27-a62c-dfe529f789d3",
-        "properties": [
-          {
-            "name": "dimensions",
-            "type": "IDP_ARRAY",
-            "value": [
-              4.178648471832275,
-              3.370419502258301,
-              2.0
-            ],
-            "itemtype": "IDP_FLOAT"
-          }
-        ]
-      }
-    },
-    {
       "name": "CurlyCurve-Cluster",
       "id_type": "OBJECT",
       "files": [
@@ -2462,6 +2433,35 @@
               2.0,
               2.0,
               0.0
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "V-belt",
+      "id_type": "OBJECT",
+      "files": [
+        "nice-asset.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "nice-asset_thumbnails/Object/v-belt.webp",
+        "hash": "SHA256:6667715ccf6bd9cf1d0cb21bd8a727472c3f54d4754bb89b6dfa5e1e1d29588b"
+      },
+      "meta": {
+        "catalog_id": "1ce325b0-bcdd-4d27-a62c-dfe529f789d3",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              4.178648471832275,
+              3.370419502258301,
+              2.0
             ],
             "itemtype": "IDP_FLOAT"
           }
@@ -4958,8 +4958,8 @@
     },
     {
       "path": "nice-asset.blend",
-      "size_in_bytes": 20458221,
-      "hash": "SHA256:f62077c1191cd8bf3c978765fa5968feba68e69c6f9383d968087c75e979cad4",
+      "size_in_bytes": 20458500,
+      "hash": "SHA256:0198deb273f00b175b93f51e2c3aae9896b236e016fcda22fcd638ca95647839",
       "blender_version": "5.3.31"
     },
     {
