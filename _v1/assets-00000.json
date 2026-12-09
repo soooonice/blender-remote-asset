@@ -1,5 +1,5 @@
 {
-  "asset_count": 119,
+  "asset_count": 120,
   "file_count": 5,
   "assets": [
     {
@@ -2312,6 +2312,35 @@
               0.273719847202301,
               0.2717256546020508,
               0.0
+            ],
+            "itemtype": "IDP_FLOAT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Conveyor belt",
+      "id_type": "OBJECT",
+      "files": [
+        "nice-asset.blend"
+      ],
+      "bl_versions": {
+        "min": "5.3"
+      },
+      "thumbnail": {
+        "url": "nice-asset_thumbnails/Object/conveyor-belt.webp",
+        "hash": "SHA256:6667715ccf6bd9cf1d0cb21bd8a727472c3f54d4754bb89b6dfa5e1e1d29588b"
+      },
+      "meta": {
+        "catalog_id": "1ce325b0-bcdd-4d27-a62c-dfe529f789d3",
+        "properties": [
+          {
+            "name": "dimensions",
+            "type": "IDP_ARRAY",
+            "value": [
+              4.178648471832275,
+              3.370419502258301,
+              2.0
             ],
             "itemtype": "IDP_FLOAT"
           }
@@ -4929,8 +4958,8 @@
     },
     {
       "path": "nice-asset.blend",
-      "size_in_bytes": 20397478,
-      "hash": "SHA256:741582284c7b43d22fa8c4d4378fd046f4d64cef7a1a5d3745ffeb5d38f8a98d",
+      "size_in_bytes": 20458221,
+      "hash": "SHA256:f62077c1191cd8bf3c978765fa5968feba68e69c6f9383d968087c75e979cad4",
       "blender_version": "5.3.31"
     },
     {
